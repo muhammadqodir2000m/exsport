@@ -1,0 +1,220 @@
+/* Pages.css fayli */
+
+/* Umumiy stillar */
+.pages-section {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f0f2f5;
+  padding: 60px 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Bo'lim sarlavhasi */
+.section-header-centered {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* Yuqori qismdagi xizmat kartochkalari */
+.cards-grid.top-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+.card.top-card {
+  background-color: #e6f0ff; /* Ochiq ko'k fon */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card.top-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+  width: 65px;
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+.top-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.top-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* Pastki qismdagi tashish yo'nalishlari */
+.scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.cards-grid.bottom-grid {
+  display: flex;
+  gap: 25px;
+  padding: 15px;
+  overflow-x: auto; /* Gorizontal surishni yoqish */
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none; /* Firefox uchun surish panelini yashirish */
+}
+
+/* Chrome, Safari, va boshqalar uchun surish panelini yashirish */
+.cards-grid.bottom-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.card.bottom-card {
+  flex: 0 0 300px; /* Kartochka kengligini belgilash */
+  background-color: #212529; /* To'q fon */
+  color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  padding: 0;
+  overflow: hidden;
+  text-align: left;
+  scroll-snap-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card.bottom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.bottom-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.bottom-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* Tugmalar */
+.btn-secondary {
+  background-color: #3b82f6;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* Navigatsiya tugmalari (chapga/o'ngga surish uchun) */
+.scroll-btn {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 10;
+  position: absolute;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.scroll-btn.left {
+  left: 0;
+  transform: translateX(-50%);
+}
+
+.scroll-btn.right {
+  right: 0;
+  transform: translateX(50%);
+}
+
+.scroll-btn:hover {
+  background-color: #f0f0f0;
+}
+
+.scroll-btn svg {
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+
+/* Mobil qurilmalar uchun stil (responsiv dizayn) */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+  }
+
+  .cards-grid.top-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scroll-wrapper {
+    padding: 0;
+  }
+
+  .scroll-btn {
+    display: none; /* Mobil qurilmalarda tugmalarni yashirish */
+  }
+
+  .card.bottom-card {
+    flex: 0 0 90%;
+  }
+}

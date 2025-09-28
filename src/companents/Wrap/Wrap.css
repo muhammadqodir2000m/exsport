@@ -1,0 +1,116 @@
+/* wrap-section: Fon rasmi va to'liq sahifani qoplash */
+.wrap-section {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    /* YANGI FON RASMI MANBASI */
+    background-image: url('https://www.wtlogistic.uz/assets/turkey-truck-BAXxRWCJ.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Agar fon harakatlanmasligini istasangiz */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* background-overlay: Fonni biroz xiralashtirish uchun qatlam */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Fonni rasm sxemasidagi kabi xiralashtirish */
+    backdrop-filter: blur(10px); 
+    /* To'q rang berish uchun, chunki rasm o'zi yorug' */
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+/* form-container: Formani sahifa markazida ushlab turish */
+.form-container {
+    position: relative; 
+    z-index: 10;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* blur-modal: Asosiy modal blok (xiralashtirilgan) */
+.blur-modal {
+    padding: 30px;
+    /* Rasm sxemasida modalning o'zi ham biroz yarim shaffof va xira */
+    background-color: rgba(255, 255, 255, 0.1); 
+    border-radius: 10px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px); /* Modalning orqasini xiralashtirish */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-title {
+    color: white;
+    font-size: 1.3rem; /* Rasm sxemasidagi kabi biroz kichikroq */
+    font-weight: 500;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Input maydonlari */
+.blur-modal input {
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 20px;
+    background: transparent;
+    border: none;
+    /* Rasm sxemasidagi kabi chiziq */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6); 
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.blur-modal input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.blur-modal input:focus {
+    border-bottom-color: #3b82f6; 
+}
+
+/* Yuborish tugmasi */
+.submit-btn {
+    padding: 12px 20px;
+    background-color: #3b82f6; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, opacity 0.3s;
+    margin-top: 10px;
+}
+
+.submit-btn:hover:not(:disabled) {
+    background-color: #2563eb;
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Status ranglari */
+.submit-btn.sending {
+    background-color: #f59e0b; 
+}
+
+.submit-btn.success {
+    background-color: #10b981; 
+}
+
+.submit-btn.error {
+    background-color: #ef4444; 
+}

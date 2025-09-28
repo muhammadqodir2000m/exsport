@@ -1,0 +1,259 @@
+/* Content.css */
+
+/* Umumiy section stillari */
+.truck-section {
+  padding: 60px 0;
+  background-color: #f8f9fa; /* Yengil fon rang */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Yuqori sarlavha va subtitrlarning stillari */
+.truck-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.truck-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.highlight-text {
+  color: #007bff; /* Ko'k rang */
+}
+
+.truck-subtitle {
+  font-size: 18px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Navigatsiya tugmalari stillari */
+.truck-nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* Tugmalar orasidagi masofa */
+  margin-bottom: 40px;
+}
+
+.nav-btn {
+  background-color: #e9ecef; /* Kulrang fon */
+  color: #495057; /* Qora matn */
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px; /* Yumaloq burchaklar */
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease; /* Yumshoq animatsiya */
+}
+
+.nav-btn:hover {
+  background-color: #dee2e6;
+}
+
+.nav-btn.active {
+  background-color: #007bff; /* Faol tugma ko'k fon */
+  color: #fff; /* Faol tugma oq matn */
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2); /* Yengil soya */
+}
+
+/* Kartaning asosiy stillari */
+.truck-card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Katta soya */
+  padding: 30px;
+}
+
+.truck-card-content {
+  display: flex;
+  flex-wrap: wrap; /* Kichik ekranlarda elementlar pastga tushadi */
+  gap: 30px;
+}
+
+.left-side {
+  flex: 1;
+  min-width: 300px; /* Minimal kenglik */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Rasmni markazga joylash */
+  justify-content: center;
+  padding: 20px;
+}
+
+.truck-image {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* Diagramma stillari - agar ishlatilsa */
+.truck-diagram {
+    max-width: 100%;
+    height: auto;
+}
+
+.right-side {
+  flex: 1.5; /* O'ng tomon ko'proq joy egallaydi */
+  min-width: 350px; /* Minimal kenglik */
+  padding: 20px;
+}
+
+.right-side h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.sub-description {
+  font-size: 17px;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.right-side p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+/* Hajm tanlash stillari */
+.volume-section {
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.volume-section h4 {
+  font-size: 18px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.volume-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.volume-pill {
+  background-color: #e9ecef; /* Kulrang fon */
+  color: #495057; /* Qora matn */
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid transparent; /* Chegara */
+}
+
+.volume-pill:hover {
+  background-color: #dee2e6;
+}
+
+/* Faol hajm variantini belgilash uchun, agar siz faol holatni qo'shmoqchi bo'lsangiz: */
+/* .volume-pill.active { 
+    background-color: #007bff;
+    color: #fff;
+    border-color: #007bff;
+} */
+
+
+/* Texnik xususiyatlar stillari */
+.specifications {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dotted #ccc; /* Teshiklik chiziq */
+}
+
+.spec-row:last-child {
+  border-bottom: none; /* Oxirgi qatorda chiziq bo'lmaydi */
+}
+
+.spec-label {
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+}
+
+.spec-value {
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Buyurtma berish tugmasi */
+.order-button {
+  background-color: #007bff; /* Ko'k fon */
+  color: #fff; /* Oq matn */
+  border: none;
+  padding: 15px 35px;
+  border-radius: 30px; /* Kengroq yumaloq burchaklar */
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: 100%; /* To'liq kenglik */
+  max-width: 300px; /* Maksimal kenglik */
+  display: block; /* Markazga joylashish uchun */
+  margin: 25px auto 0 auto; /* Pastki masofa va markazga joylashish */
+}
+
+.order-button:hover {
+  background-color: #0056b3; /* To'qroq ko'k */
+  transform: translateY(-2px); /* Yengil ko'tarilish effekti */
+}
+
+/* Responsivlik uchun media so'rovlari */
+@media (max-width: 768px) {
+  .truck-title {
+    font-size: 28px;
+  }
+
+  .truck-subtitle {
+    font-size: 16px;
+  }
+
+  .truck-nav {
+    flex-direction: column; /* Kichik ekranlarda tugmalar ustma-ust tushadi */
+    align-items: center;
+  }
+
+  .nav-btn {
+    width: 80%; /* Kengroq tugmalar */
+    max-width: 250px;
+  }
+
+  .truck-card-content {
+    flex-direction: column; /* Karta elementlari ustma-ust tushadi */
+    align-items: center;
+  }
+
+  .left-side, .right-side {
+    min-width: unset; /* Minimal kenglikni olib tashlash */
+    width: 100%;
+    padding: 10px;
+  }
+
+  .order-button {
+    max-width: 100%;
+  }
+}

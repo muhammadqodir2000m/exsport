@@ -1,0 +1,148 @@
+/* Asosiy ranglar */
+:root {
+    --color-dark-bg: #343a40; /* Rasm foniga o'xshash kulrang */
+    --color-card-bg: #495057; /* Karta foniga o'xshash kulrang */
+    --color-primary: #4a90e2; /* Ko'k rang (Ikonka va Sarlavha) */
+    --color-text-light: #f8f9fa; /* Oq/Och kulrang matn */
+    --color-text-dim: #ced4da; /* Xira matn */
+    --color-copyright: #6c757d; /* Copyright matni */
+}
+
+/* 1. Asosiy konteyner */
+.main-footer {
+    background-color: var(--color-dark-bg);
+    color: var(--color-text-dim);
+    padding: 3rem 0; /* Yuqori va pastki bo'shliq */
+}
+
+.footer-content {
+    max-width: 1200px; /* Maksimal kenglik */
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* 2. Grid tizimi va Kartalar */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobil/Kichik ekran */
+    gap: 2rem;
+    justify-content: center;
+}
+
+@media (min-width: 768px) { /* O'rta ekranlar */
+    .grid-container {
+        grid-template-columns: repeat(2, 300px); /* 2 ta bir xil kenglikdagi ustun */
+        gap: 2rem;
+    }
+}
+
+/* Kartaning umumiy stili */
+.block-card {
+    background-color: var(--color-card-bg);
+    padding: 2rem;
+    border-radius: 8px; /* Yumaloq burchaklar */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+}
+
+/* 3. Sarlavhalar */
+.block-title {
+    color: var(--color-primary);
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.title-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 0.5rem;
+}
+
+/* 4. Navigatsiya havolalari */
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.footer-link {
+    color: var(--color-text-dim);
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: color 0.2s;
+    padding: 0.1rem 0;
+}
+
+.footer-link:hover {
+    color: var(--color-text-light);
+}
+
+/* 5. Kontakt detallari */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+}
+
+.detail-icon, .icon-placeholder {
+    width: 18px;
+    height: 18px;
+    margin-right: 0.8rem;
+    color: var(--color-primary); /* Ikonka rangi ko'k */
+    flex-shrink: 0;
+}
+
+.detail-text {
+    font-size: 0.9rem;
+    color: var(--color-text-dim);
+}
+
+.email-link:hover {
+    color: var(--color-text-light);
+}
+
+/* Manzil uchun maxsus stil, agar matn ko'p bo'lsa tepada bo'lishi uchun */
+.address-item {
+    align-items: flex-start;
+}
+.map-icon {
+    margin-top: 0.15rem;
+}
+
+/* 6. Ijtimoiy tarmoqlar */
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    padding-top: 0.5rem;
+}
+
+.social-icon {
+    color: var(--color-text-dim); /* Rasmda ochroq rangda */
+    font-size: 1.4rem;
+    transition: color 0.2s;
+}
+
+.social-icon:hover {
+    color: var(--color-text-light); /* Hoverda oq rang */
+}
+
+/* 7. Copyright */
+.copyright-section {
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Ingichka oq chiziq */
+}
+
+.copyright-text {
+    font-size: 0.75rem;
+    color: var(--color-copyright);
+}

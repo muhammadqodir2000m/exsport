@@ -1,0 +1,247 @@
+/* ================================== */
+/* 1. GLOBAL USLUBLAR        */
+/* ================================== */
+
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    color: #111827;
+    background-color: #f3f4f6; 
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ================================== */
+/* 2. HEADER USLUBLAR        */
+/* ================================== */
+
+.header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 10px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 60px;
+}
+
+/* Logo va Kompaniya nomi */
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.logo-box > span:first-child { 
+    font-size: 1.25rem; 
+    font-weight: 800;
+    color: #111827;
+}
+.company-name {
+    font-size: 0.75rem; 
+    font-weight: 500;
+    color: #374151;
+    line-height: 1.2;
+    padding-left: 5px; 
+    border-left: 1px solid #d1d5db;
+}
+
+/* Navigatsiya uslubi */
+.nav {
+    display: flex;
+    gap: 20px;
+    font-size: 0.9rem;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.nav a:hover {
+    color: #2563eb;
+}
+
+/* Tugma va Bayroqlar joylashuvi */
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Tugma va bayroqlar orasidagi bo'shliq */
+}
+
+/* "Biz bilan bog'laning" tugmasi */
+.btn-primary {
+    background: #4285f4; 
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 6px; 
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    transition: background-color 0.3s ease;
+    white-space: nowrap; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); 
+}
+
+.btn-primary:hover:not(:disabled) {
+    background: #3367d6; 
+}
+
+/* Bayroqlar uslubi */
+.flags {
+    display: flex;
+    gap: 5px;
+}
+
+.flags img {
+    /* Bayroqlarni dumaloq qilish */
+    width: 30px; 
+    height: 30px; 
+    object-fit: cover;
+    
+    border-radius: 50%; /* Dumaloq shakl */
+    
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    border: 1px solid #e0e0e0; 
+    opacity: 0.7; /* Aktiv bo'lmagan bayroqlar xira ko'rinsin */
+    transition: opacity 0.2s, border 0.2s, box-shadow 0.2s;
+}
+
+/* Aktiv (tanlangan) til bayrog'i uchun uslub */
+.flags img.active-flag {
+    opacity: 1; 
+    border: 2px solid #2563eb; /* Moviy ramka qo'shish */
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.8);
+}
+
+/* ================================== */
+/* 3. MODAL USLUBLAR (To'q rangli)  */
+/* ================================== */
+
+/* Modal overlay: qora yarim shaffof fon */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.85); 
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1500;
+}
+
+/* Modal oyna (Rasmdagi to'q ko'k uslub) */
+.modal {
+  background: #1e293b; 
+  border-radius: 8px;
+  padding: 30px 40px; 
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  color: #f8fafc; 
+  position: relative; 
+}
+
+/* Yopish tugmasi (X) */
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 28px;
+    color: #94a3b8;
+    cursor: pointer;
+    font-weight: 300;
+    transition: color 0.2s;
+}
+.close-btn:hover {
+    color: #fff;
+}
+
+/* Modal sarlavhasi */
+.modal h2 {
+  color: #f8fafc;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+/* Form label va input */
+.modal label {
+  display: block;
+  margin-bottom: 25px; 
+  font-weight: 400; 
+  font-size: 1rem;
+  color: #cbd5e1; 
+}
+
+/* Input uslubi */
+.modal input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-top: 8px;
+  background-color: #334155; 
+  border: 1px solid #475569; 
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #f8fafc; 
+  transition: border-color 0.3s ease;
+}
+
+.modal input:focus {
+  outline: none;
+  border-color: #3b82f6; 
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+}
+
+/* Faqat bitta tugma joylashgan joy */
+.modal-actions-single {
+    margin-top: 30px;
+}
+
+/* Yuborish tugmasi (modal ichidagi) */
+.btn-primary.full-width {
+  width: 100%;
+  padding: 14px;
+  background: #3b82f6; 
+  font-size: 1.1rem; 
+  font-weight: 600;
+  border-radius: 4px;
+  border: none;
+}
+
+.btn-primary.full-width:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.btn-primary:disabled {
+  background: #7dd3fc;
+  cursor: default;
+}
+
+
+/* Avvalgi ikki tugmali uslubni yashirish */
+.modal-actions {
+  display: none; 
+}
+.btn-secondary {
+    display: none;
+}

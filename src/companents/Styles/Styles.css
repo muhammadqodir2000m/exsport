@@ -1,0 +1,162 @@
+/* =========================================
+   CONTACT SECTION STYLES
+   ========================================= */
+
+/* Asosiy konteyner: to'liq kenglik, to'q ko'k fon */
+.contact-section {
+    position: relative;
+    width: 100%;
+    /* Rasmdagi to'q ko'k fonga mos rang */
+    background-color: #0d1a3c; 
+    padding: 80px 0;
+    overflow: hidden;
+    color: white;
+}
+
+/* Fonni xiralashtiruvchi effekt yoki tekstura */
+.contact-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Fon rasmi URL'ini o'zgartiring agar aniq rasm manbangiz bo'lsa */
+    background-image: url('https://images.unsplash.com/photo-1517479149772-510b65478a06?fit=crop&w=1200&q=80'); 
+    background-size: cover;
+    opacity: 0.15; /* Yengil tekstura effekti */
+    z-index: 1;
+    filter: blur(1px);
+}
+
+/* Kontentni markazlashtirish va joylashtirish */
+.contact-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2; /* Kontentni fondan ustun qilish */
+}
+
+/* Chap ustun: Ma'lumotlar bloki */
+.contact-info-block {
+    flex: 1;
+    max-width: 500px;
+    padding-right: 40px;
+}
+
+.contact-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #f7f7f7;
+}
+
+.contact-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    opacity: 0.85;
+}
+
+/* Har bir kontakt elementi stili */
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px; /* Rasmdagi kabi kattaroq bo'shliq */
+}
+
+/* Ikonka aylanasi */
+.contact-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.15); /* Yarim shaffof oq fon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.contact-icon svg {
+    color: #4a90e2; /* Ikonka uchun yorqin ko'k rang */
+    font-size: 1.1rem;
+}
+
+.contact-text-value {
+    display: block;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.contact-text-label {
+    display: block;
+    font-size: 0.85rem;
+    opacity: 0.7;
+    margin-top: 2px;
+}
+
+/* O'ng ustun: Xarita bloki (Glassmorphism effektida) */
+.contact-map-block {
+    width: 100%;
+    max-width: 550px;
+    height: 400px; 
+    
+    /* Rasmdagi xiralashtirilgan oq modal effektiga taqlid qilish */
+    background: rgba(255, 255, 255, 0.1); 
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    overflow: hidden;
+    position: relative;
+}
+
+.contact-map-block iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+/* =========================================
+   RESPONSIVE STYLES
+   ========================================= */
+
+@media (max-width: 1024px) {
+    .contact-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-info-block {
+        max-width: 100%;
+        padding-right: 0;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    
+    /* Kontakt elementlari markazga */
+    .contact-info-block .contact-item {
+        justify-content: center;
+    }
+    
+    .contact-map-block {
+        max-width: 100%;
+        height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-section {
+        padding: 50px 0;
+    }
+    .contact-title {
+        font-size: 1.8rem;
+    }
+}

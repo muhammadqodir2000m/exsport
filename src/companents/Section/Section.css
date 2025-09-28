@@ -1,0 +1,101 @@
+/* Section.css fayli */
+
+.section-container {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f0f4f9;
+  padding: 60px 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  align-items: flex-start;
+}
+
+.image-block {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.truck-image {
+  width: 100%;
+  height: auto;
+  max-width: 500px;
+  border-radius: 8px;
+}
+
+.text-block {
+  flex: 1;
+  color: #333;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.service-item {
+  margin-bottom: 30px;
+}
+
+.service-subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3b82f6; /* Moviy rang */
+  margin-bottom: 10px;
+}
+
+.service-item p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.service-list {
+  list-style-type: none; /* Nuqtalarni o'chirish */
+  padding-left: 0;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Pastki qismdagi keng matn */
+.bottom-text {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+/* Responsive dizayn */
+@media (max-width: 992px) {
+  .content-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+  .section-title {
+    text-align: center;
+  }
+  .image-block {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  .service-subtitle {
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,96 @@
+/* Hero.css fayli */
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 60vh; /* Rasmga o'xshab balandlikni 60% qilib belgilaymiz */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Rasmni to'liq to'ldirish uchun */
+  z-index: 1;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); /* Yarim-shaffof qora qatlam */
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  color: #fff; /* Oq matn */
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+}
+
+.hero-text-block {
+  text-align: left; /* Matnni chapga tekislash */
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-description {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.hero-btn {
+  background-color: #3b82f6;
+  color: #fff;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #2563eb;
+}
+
+/* Kichik ekranlar uchun responsive dizayn */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 50vh;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-text-block {
+    text-align: center; /* Kichik ekranlarda matnni markazga tekislash */
+  }
+}

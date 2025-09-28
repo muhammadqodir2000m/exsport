@@ -1,0 +1,190 @@
+{
+  "companyName": "Transport & Logistics",
+  
+  "navHome": "Home",
+  "navAbout": "About Us",
+  "navServices": "Services",
+  "navShipments": "Shipments",
+  "navBenefits": "Benefits",
+  "navContact": "Contact",
+  "btnContact": "Contact Us",
+  
+  "modalTitle": "Contact Us",
+  "labelName": "Name",
+  "labelPhone": "Phone",
+  "labelEmail": "Email",
+  "labelRoute": "Cargo Route",
+  "btnSubmit": "Send",
+  "sending": "Sending...",
+  "alertRequired": "Fill all fields!",
+  "alertSuccess": "Message sent!",
+  "alertError": "Error occurred:",
+  "alertNetwork": "Network error.",
+  
+  "heroTitle": "Fast and safe delivery guaranteed!",
+  "heroDescription": "Our fleet consists of the best trucks in its class, ready to deliver your cargo quickly and safely anywhere.",
+  "heroBtn": "Get Started",
+  
+  "featuresHeader": "Our logistics is",
+  "featuresHeaderHighlight": "Your advantage",
+  "featuresSubtitle": "We are focused on providing high-quality logistics and reliable delivery to any point in Europe and the CIS.",
+  
+  "advTitle1": "Experience since 2020",
+  "advDesc1": "Road freight transport since 2020",
+  "advTitle2": "High-level service",
+  "advDesc2": "Professional and comprehensive approach",
+  "advTitle3": "Top rating",
+  "advDesc3": "5-star reliability score in WTL community",
+  
+  "servicesHeader": "Our Services",
+  "servTitle1": "Road transport",
+  "servDesc1": "Reliable and efficient road transport",
+  "servTitle2": "Cargo consolidation",
+  "servDesc2": "Combining small cargo batches for better delivery",
+  "servTitle3": "Delivery from China",
+  "servDesc3": "Fast and reliable China shipments",
+  "servTitle4": "Delivery to remote areas",
+  "servDesc4": "Service to hard-to-reach locations",
+  "servTitle5": "Warehousing",
+  "servDesc5": "Modern storage facilities",
+  
+  "secHeader": "Services",
+  "secService1Title": "Groupage delivery",
+  "secService1Desc": "Fast and reliable small cargo delivery in Uzbekistan, Russia, Kazakhstan",
+  "secService1ListItem1": "Cargo weight: 1 kg – 10 tons",
+  "secService1ListItem2": "Routes: Uzbekistan-Russia, Uzbekistan-Kazakhstan, and reverse",
+  
+  "secService2Title": "Road freight transport",
+  "secService2Desc": "Transport for large cargo across Uzbekistan, Russia, Kazakhstan, Turkey, Europe",
+  "secService2ListItem1": "Cargo weight: 10 – 21 tons",
+  "secService2ListItem2": "Routes: Uzbekistan, Russia, Kazakhstan, Turkey, Europe",
+  
+  "secBottomText": "We provide door-to-door delivery for all types of cargo—including equipment, machinery, construction materials, furniture, appliances, spare parts, and even aircraft—with speed and top quality.",
+  
+  "aboutTitle": "About Us",
+  "aboutDesc": "A dynamically developing company operating in the freight market for over 5 years. Our focus is road transport in Europe, Russia, Turkey, and CIS countries.",
+  
+  "benefitsTitle": "Our Advantages",
+  "benefit1": "Trucks from 1 to 22 tons.",
+  "benefit2": "Truly stable rates. Transportation and forwarding of cargo of any complexity.",
+  "benefit3": "Consultative assistance during loading/unloading.",
+  "benefit4": "Customs broker assistance.",
+  "benefit5": "We work with legal entities and individual entrepreneurs.",
+  "benefit6": "Any form of payment.",
+  
+  "textBlock1a": "Transit delivery (consolidated shipping) is always economical. The client pays only for one-way delivery, not for the entire truck journey.",
+  "textBlock1b": "-30% of the delivery cost.",
+  "textBlock2": "At the same time, the advantages of a large transport company are maintained: reliable transport, experienced drivers, tested routes, and guaranteed safety of your property.",
+  "textBlock3": "Even with urgent orders, transport is always available.",
+  "textBlock4": "By maintaining control over all stages of delivery, we know exactly where the cargo is, its deadlines, and the date of arrival at the final destination.",
+  "textBlock5": "We have earned a reputation as a reliable partner in the market.",
+  "textBlock6": "You can trust us.",
+  "contactCta": "To find out the exact cost, determine the possibility of delivery on a specific date, or get advice on any questions that arise – leave a request on the website or simply call.",
+  
+  "trustSectionTitle": "Reliability and Security",
+  "trustSectionSubtitle": "We guarantee reliable and safe delivery of your cargo using modern technologies and tested methods.",
+  
+  "card1Alt": "Team icon",
+  "card1Title": "Experienced Team",
+  "card1Desc": "Our team consists of experienced specialists ready to provide high-level service and support.",
+  
+  "card2Alt": "Support icon",
+  "card2Title": "Customer Support",
+  "card2Desc": "We are always ready to assist with your questions or delivery issues, with 24/7 online support available.",
+  
+  "card3Alt": "Global Network icon",
+  "card3Title": "Global Network",
+  "card3Desc": "Our network covers European countries, allowing us to provide the most convenient and efficient delivery routes.",
+  
+  "card4Alt": "Fast delivery icon",
+  "card4Title": "Fast Delivery",
+  "card4Desc": "Fast and reliable delivery, experienced team, and 24/7 support.",
+  
+  "route1Alt": "Delivery from Europe",
+  "route1Title": "Delivery from Europe",
+  "route1Desc": "Reliable logistics services for fast and safe cargo delivery from Europe.",
+  
+  "route2Alt": "Shipment from Russia",
+  "route2Title": "Shipments from Russia",
+  "route2Desc": "Fast and reliable delivery of all types of cargo from Russia to Uzbekistan.",
+  
+  "route3Alt": "Shipment from Kazakhstan",
+  "route3Title": "Shipments from Kazakhstan",
+  "route3Desc": "Fast and convenient delivery of goods from Kazakhstan to Uzbekistan.",
+  
+  "route4Alt": "Regional delivery",
+  "route4Title": "Regional Delivery",
+  "route4Desc": "Services for fast and affordable delivery of regional cargo.",
+  
+  "btnOrder": "Order Now",
+  
+  "specs": {
+    "Ichki uzunligi": "Internal Length:",
+    "Ichki kengligi": "Internal Width:",
+    "Ichki balandligi": "Internal Height:",
+    "Yuk ko‘tarish quvvati": "Payload Capacity:",
+    "Yuk ko‘tarish quvvati (Oraliq)": "Payload Capacity (Range):"
+  },
+  
+  "trucks": {
+    "mainTitle": "Our Trucks",
+    "selectVolume": "Select Volume:",
+    "orderButton": "Order Now",
+    "imageAlt": "{truck} Truck",
+    
+    "Eurofura": {
+      "title": "Eurofura",
+      "headerSubtitle": "Up to 21 tons, volume up to 90m³",
+      "subtitle": "Standard flat-floor semi-trailer with tilt cover",
+      "description": "Thoughtful logistics can breathe new life into a business!",
+      "volumeOptions": ["82 m³ (EURO)", "86 m³ (EURO)", "90 m³ (EURO)", "92 m³ (EURO)", "96 m³ (JUMBO)"],
+      "image": "https://www.wtlogistic.uz/assets/eurofura-InAm4YcL.png",
+      "specs": {
+        "Ichki uzunligi": "13.6 M",
+        "Ichki kengligi": "2.45 M",
+        "Ichki balandligi": "2.45 M",
+        "Yuk ko‘tarish quvvati": "20-24 TONS"
+      }
+    },
+    
+    "Tonar": {
+      "title": "Tonar",
+      "headerSubtitle": "Up to 25 tons, volume up to 110m³",
+      "subtitle": "Flat-floor and high-tilt semi-trailer",
+      "description": "Flat-floor and high-tilt semi-trailer (up to 110m³)",
+      "volumeOptions": ["100 m³", "110 m³", "120 m³ (MEGA)"],
+      "image": "https://www.wtlogistic.uz/assets/tonar-truck-url.png",
+      "specs": {
+        "Ichki uzunligi": "13.6 M",
+        "Ichki kengligi": "2.45 M",
+        "Ichki balandligi": "3.0 M",
+        "Yuk ko‘tarish quvvati": "20-25 TONS"
+      }
+    },
+    
+    "Midsize": {
+      "title": "Midsize",
+      "headerSubtitle": "Up to 10 tons, volume up to 45m³",
+      "subtitle": "Optimal transport solution for midsize cargo shipments",
+      "description": "When midsize hauling is required, our logistics company delivers cargo strictly within set deadlines along the specified route.",
+      "volumeOptions": ["10 tons (45 m³)", "5 tons (38 m³)"],
+      "image": "https://www.wtlogistic.uz/assets/midsize-truck-url.png",
+      "specs": {
+        "Ichki uzunligi": "6.2 M",
+        "Ichki kengligi": "2.45 M",
+        "Ichki balandligi": "2.7 M",
+        "Yuk ko‘tarish quvvati": "10 TONS",
+        "Yuk ko‘tarish quvvati (Oraliq)": "5-10 TONS"
+      }
+    }
+  },
+  
+  "placeholderFrom": "From",
+  "placeholderTo": "To",
+  "labelCargoName": "Cargo Name",
+
+  "needReliableLogistics": "Need reliable logistics?",
+  "contactBlockDescription": "Our modern fleet and logistics experience allow us to manage business risks by delivering your cargo quickly and safely anywhere in Europe and the CIS.",
+  "workHoursTime": "Mon-Sat from 9:00 to 18:00",
+  "workHoursLabel": "Working Hours"
+}
